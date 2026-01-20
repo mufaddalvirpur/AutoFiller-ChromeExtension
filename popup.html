@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zobsai Autofill</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h2>Zobsai Filler</h2>
+    </header>
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" id="name" placeholder="John Doe">
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="email" placeholder="john@example.com">
+    </div>
+    <div class="form-group">
+      <label>Phone</label>
+      <input type="text" id="phone" placeholder="+1 234 567 890">
+    </div>
+    <div class="form-group">
+      <label>Skills (comma separated)</label>
+      <textarea id="skills" rows="3" placeholder="JS, React, Node..."></textarea>
+    </div>
+
+    <div class="actions">
+      <button id="saveBtn" class="secondary">Save Profile</button>
+      <button id="fillBtn" class="primary">Autofill Form</button>
+    </div>
+
+    <p id="status" class="status"></p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

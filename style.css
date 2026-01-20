@@ -1,0 +1,13 @@
+body { width: 320px; font-family: 'Segoe UI', sans-serif; padding: 0; margin: 0; background: #f9f9f9; }
+.container { padding: 15px; }
+header h2 { margin: 0 0 15px 0; font-size: 18px; color: #333; }
+.form-group { margin-bottom: 10px; }
+label { display: block; font-size: 12px; color: #666; margin-bottom: 4px; }
+input, textarea { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; font-size: 13px; }
+.actions { display: flex; gap: 10px; margin-top: 15px; }
+button { flex: 1; padding: 10px; border: none; border-radius: 4px; cursor: pointer; font-weight: 600; }
+.primary { background: #2563eb; color: white; }
+.primary:hover { background: #1d4ed8; }
+.secondary { background: #e5e7eb; color: #374151; }
+.secondary:hover { background: #d1d5db; }
+.status { font-size: 12px; text-align: center; color: green; margin-top: 10px; height: 15px; }
